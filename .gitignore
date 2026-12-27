@@ -25,3 +25,6 @@ terraform.rc
 # OS/editor noise
 .DS_Store
 Thumbs.db
+
+# Editor workspace files
+*.code-workspace
